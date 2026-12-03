@@ -48,4 +48,5 @@ If you need help, please contact the administrator of the site « {sitename} » 
 {sitename}";
 $string['pluginname'] = 'resend password profile';
 $string['privacy:metadata'] = 'The Resend Password Profile plugin does not store any personal data.';
+$string['resend_password_profile:resend'] = 'See the resend button.';
 $string['subject'] = 'Your account on {sitename}.';
