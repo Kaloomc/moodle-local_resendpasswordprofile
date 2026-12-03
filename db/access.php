@@ -25,11 +25,11 @@
 defined('MOODLE_INTERNAL') || die();
 
 $capabilities = [
-        'local/resend_password_profile:resend' => [
-                'captype' => 'read',
-                'contextlevel' => CONTEXT_SYSTEM,
-                'archetypes' => [
-                        'manager' => CAP_ALLOW,
-                ],
-        ]
+    'local/resend_password_profile:resend' => [
+        'captype' => 'read',
+        'contextlevel' => CONTEXT_SYSTEM,
+        'archetypes' => [
+            'manager' => CAP_ALLOW,
+        ],
+    ]
 ];
